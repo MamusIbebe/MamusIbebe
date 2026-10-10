@@ -15,6 +15,8 @@ https://github.com/MamusIbebe/OpenVAS-LAB
 
 <h2> 🤳 Connect with me:</h2>
 
+https://github.com/MamusIbebe/rhel-fleet-patching
+
 
 
 
