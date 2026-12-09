@@ -1,38 +1,21 @@
-<h1>Hi, I'm Mamus! <br/><a href="https://github.com/joshmadakor1"></a>Linux System Admin | Production Support | Kubernetes Admin </a>
+# Hi, I'm Mamus! AI/ML Systems, MLOps & Kubernetes Engineer
 
+I build end-to-end machine learning pipelines, predictive models, and resilient cloud-native infrastructure on Linux and Kubernetes.
 
+### 🚀 AI/ML & MLOps Projects
+- **[pipelinegpt](https://github.com)** – Automated Python LLM and data pipeline tooling.
+- **[mlops-sprint](https://github.com)** – Reproducible MLOps workflows for model training, tracking, and deployment.
+- **[aircraft-predictive-maintenance](https://github.com)** – Predictive machine learning pipeline for equipment failure forecasting.
 
+### ☸️ Cloud, Kubernetes & Infrastructure
+- **[kubernetes-troubleshooting](https://github.com)** – Cluster diagnostics, debugging playbooks, and production reliability labs.
+- **[netflix-devsecops-pipeline](https://github.com)** – Automated CI/CD deployment and security pipeline.
+- **[rhel-fleet-patching](https://github.com)** – Automated Linux fleet management and patching workflows.
 
-<h3>👨‍💻 Cybersecurity Project Projects:</h3>
+### 🛠️ Certifications & Stack
+- **Languages & ML:** Python, Bash, PyTorch, MLflow, FastAPI, Docker
+- **Cloud & Orchestration:** Kubernetes (CKA), AWS, Microsoft Azure, RHEL/Linux
+- **Certifications:** Certified Kubernetes Administrator (CKA), CompTIA Linux+, CompTIA Security+, CySA+, ISC2 CC
 
-https://github.com/MamusIbebe/MS-AZURE-HONEYNET-SOC-MANAGEMNT
-
-https://github.com/MamusIbebe/NESSUS-VULNERABILITY-LAB
-
-https://github.com/MamusIbebe/netflix-devsecops-pipeline
-
-https://github.com/MamusIbebe/OpenVAS-LAB
-
-https://github.com/MamusIbebe/rhel-fleet-patching
-
-<h2> 🤳 Connect with me:</h2>
-
-
-
-
-
-
-
-
-
-Here are some ideas to get you started:
-
-- 🔭 I currently have CompTIA Linux+, CompTIA Security+, ICS2 CC, CYSA+ 004, Kubernetes Admin
-- 🌱 I’m have previously worked on AWS, Microsoft Azure and SPLUNK environment
-- 👯 I’m looking to collaborate on lab and project development...
-- 🤔Professional Security Profassional
-- 💬 Ask me about anything
-- 📫 How to reach me: ibebegoodluck@hotmail.com or kluvent070@gmail.com
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: Always learning something interesting and keeping update 
--->
+### 📫 Connect With Me
+- **Email:** ibebegoodluck@hotmail.com | kluvent070@gmail.com
