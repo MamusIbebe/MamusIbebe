@@ -12,7 +12,7 @@ I build end-to-end machine learning pipelines, LLM evaluation gates, predictive 
 - **[netflix-devsecops-pipeline](https://github.com/MamusIbebe/netflix-devsecops-pipeline)** – End-to-end DevSecOps CI/CD and GitOps pipeline on AWS EKS using Jenkins, SonarQube, Trivy, Docker, Argo CD, Prometheus, and Grafana.
 - **[rhel-fleet-patching](https://github.com/MamusIbebe/rhel-fleet-patching)** – Automated RHEL 8/9 fleet provisioning, CIS Level 1 compliance hardening (OpenSCAP), canary rolling patching with EC2 snapshots, and Prometheus/Grafana monitoring via Terraform and Ansible.
 - **[sentinel-rmf-lab](https://github.com/MamusIbebe/sentinel-rmf-lab)** – Security compliance, risk management framework (RMF), and automated monitoring lab environment.
-- **[kubernetes-troubleshooting](https://github.com)** – Cluster diagnostics, debugging playbooks, and production reliability labs.
+- **[kubernetes-troubleshooting](https://github.com/MamusIbebe/kubernetes-troubleshooting)** – Cluster diagnostics, debugging playbooks, and production reliability labs.
 
 ### 🛠️ Technical Stack & Certifications
 - **Languages & ML:** Python, Bash, PyTorch, AWS Bedrock, MLflow, FastAPI, DuckDB, Streamlit
