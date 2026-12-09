@@ -1,4 +1,4 @@
-# Hi, I'm Mamus! AI/ML Systems, MLOps & Kubernetes Engineer
+# Hi, I'm Mamus! AI/ML Systems, MLOps & Kubernetes Engineer, Linux Admin, Production Support Engr.
 
 I build end-to-end machine learning pipelines, predictive models, and resilient cloud-native infrastructure on Linux and Kubernetes.
 
